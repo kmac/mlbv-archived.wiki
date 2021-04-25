@@ -1,0 +1,9 @@
+# Using mlbv-fzf
+
+If you have [fzf](https://github.com/junegunn/fzf) installed you can run the mlbv-fzf wrapper, which provides a decent text-based UI for game selection.
+
+Here's a quick demo
+
+[![asciicast](https://asciinema.org/a/GxnHtsxuwYvy65LMriPP8WCUx.svg)](https://asciinema.org/a/GxnHtsxuwYvy65LMriPP8WCUx)
+
+You can pass in some arguments that make sense. Some aren't supported. Also, you have to be using the simple game list (not --linescore). This is mainly a UI aimed at launching games.
